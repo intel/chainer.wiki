@@ -1,6 +1,5 @@
-# Intel Chainer Single Node Performance Test Configurations
 This document describes the Intel Chainer Single Node performance test configurations for your reference.
-## Hardware / BIOS configuration
+# Hardware / BIOS configuration
 * BIOS configurations
   * Broadwell	
 
@@ -33,7 +32,7 @@ This document describes the Intel Chainer Single Node performance test configura
 
     `NUMA: on` 
 * Optimize hardware in BIOS: set CPU max frequency, set 100% fan speed, check cooling system.
-## Software / OS configuration
+# Software / OS configuration
 * It is recommended to use Linux Centos 7.2 or newer for Intel Chainer.
 * Make sure that there are no unnecessary processes during training and scoring. Intel® Distribution of Chainer* is using all available resources and other processes (like monitoring tools, java processes, network traffic etc.) might impact performance. 
 * Please clean up cache to make the test result stable before each test.
