@@ -15,6 +15,8 @@ This document describes the Intel Chainer Single Node performance test configura
     `Hyper-treading (HT): on` 
 
     `NUMA: off` 
+
+    `Memory mode: cache`
   * Knights Mill	
 
     `Turbo Boost Technology: on` 
