@@ -48,7 +48,7 @@ This document describes the Intel Chainer Single Node performance test configura
 
       `export OMP_NUM_THREADS=72`
 
-      `KMP_AFFINITY=granularity=fine,compact`
+      `export KMP_AFFINITY=granularity=fine,compact`
 * With Intel Xeon Scalable processors (Skylake) , we recommend the following configurations:
   * Set CPU frequency: 
 
@@ -60,9 +60,9 @@ This document describes the Intel Chainer Single Node performance test configura
 
       `export KMP_HW_SUBSET=1T`
 
-      `OMP_NUM_THREADS=56` 
+      `export OMP_NUM_THREADS=56` 
 
-      `KMP_AFFINITY=granularity=fine,compact` 
+      `export KMP_AFFINITY=granularity=fine,compact` 
    * Run with numactl: 
 
      `numactl -l python performance.py -a ${arch} -b ${batchsize}  -i ${insize} -d ${datasize} -e ${epoch}`
