@@ -12,7 +12,7 @@ we provide Dockerfile for python2 and python3, respectively. Users can build Int
  
    `$ sudo docker images`
 
-   `$ docker run -it chainer:cpu /bin/bash`
+   `$ sudo docker run -it chainer:cpu /bin/bash`
 
 
 * how to solve docker container proxy issue
