@@ -1,6 +1,27 @@
 This document describes how to build and run Intel Chainer Docker image.
 
-we provide Dockerfile for python2 and python3, respectively. Users can build Intel Chainer Docker themselves by using the specific Dockerfile. Take python2 as an example, detailed steps are as below:
+# Run Intel Caffe Docker Image as a container
+We provide the Docker image for Ubuntu and Centos in chainer/docker directory based on python2 and python3, respectively. To run Intel Chainer Docker Image as a container, login to the environment with one of the following command support you prefer.
+* Python2-ubuntu
+
+   `$ docker pull chainer/chainer:latest-intel-python2-ubuntu`
+
+* Python2-centos
+
+   `$ docker pull chainer/chainer: latest-intel-python2-centos`
+
+* Python3-ubuntu
+
+   `$ docker pull chainer/chainer:latest-intel-python3-ubuntu`
+
+* Python3-centos
+
+   `$ docker pull chainer/chainer:latest-intel-python3-ubuntu`
+
+This cmd will download the Intel Chainer docker image from docker hub web. Please note this one may be not the latest version in the master of Intel Chainer github repo.
+
+# Build Intel Caffe Docker Image by self
+We also provide the Docker image for Ubuntu and Centos in chainer/docker directory based on python2 and python3, respectively. Take python2 as an example, detailed steps are as below:
 
 * how to build Intel Chainer Docker image
  
