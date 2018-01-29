@@ -1,6 +1,6 @@
 This document describes how to build and run Intel Chainer Docker image.
 
-# Run Intel Caffe Docker Image as a container
+# Run Intel Chainer Docker Image as a container
 We provide the Docker image for Ubuntu and Centos based on python2 and python3, respectively. To run Intel Chainer Docker Image as a container, login to the environment with one of the following command support you prefer.
 * Python2-ubuntu
 
