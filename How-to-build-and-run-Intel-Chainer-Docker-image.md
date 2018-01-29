@@ -20,7 +20,7 @@ We provide the Docker image for Ubuntu and Centos based on python2 and python3, 
 
 This cmd will download the Intel Chainer docker image from docker hub web. Please note this one may be not the latest version in the master of Intel Chainer github repo.
 
-# Build Intel Caffe Docker Image by self
+# Build Intel Chainer Docker Image by self
 We also provide the Dockerfile for Ubuntu and Centos in chainer/docker directory based on python2 and python3, respectively. Take python2 as an example, detailed steps are as below:
 
 * how to build Intel Chainer Docker image
